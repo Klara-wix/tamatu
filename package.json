@@ -1,0 +1,17 @@
+{
+  "name": "website-screenshot-tool",
+  "version": "1.0.0",
+  "description": "High-quality website screenshot tool for bulk URL processing",
+  "main": "screenshot.js",
+  "scripts": {
+    "start": "node screenshot.js",
+    "test": "node screenshot.js --test"
+  },
+  "keywords": ["screenshot", "puppeteer", "automation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.6.1",
+    "csv-parse": "^5.5.3"
+  }
+}
